@@ -1,0 +1,40 @@
+{
+  "semilla_pilotos": 11000,
+  "semilla_finales": 22000,
+  "semilla_escenarios": 33000,
+  "pilotos": 60,
+  "tiempo_piloto": 12000.0,
+  "calentamiento": 1400.0,
+  "replicas": 20,
+  "tiempo_total": 20000.0,
+  "tiempo_util": 18600.0,
+  "media_servicio": 3.6000000000000005,
+  "tasa_global_min": 0.2150537634408602,
+  "media_interarribo": 4.65,
+  "referencia_welch": 1.5097501997237366,
+  "tolerancia_welch": 0.22646252995856048,
+  "sd_pilotos": 0.1704728669496628,
+  "objetivo_semiancho": 0.1,
+  "antes": [
+    1.6177892108620178,
+    0.05853076273007551
+  ],
+  "despues": [
+    1.6207420329734532,
+    0.06545514000698054
+  ],
+  "precision_lograda": true,
+  "verificacion_fcfs": "Aprobada en todas las corridas",
+  "conteo_conservacion": "Aprobado",
+  "reparto_fuente": "Laboratorio Final - Parqueaderos.html: 25/20/27.5/27.5",
+  "criterio_original": "IC superior espera<=2 min; utilizacion<=0.85",
+  "criterio_ampliado": "Ademas IC superior total<=5 min, Lq por cajero<=3, P(espera>5)<=0.10",
+  "cajeros_recomendados_ampliado": 4,
+  "lectura_alternativa_tasa": 1.0095238095238095,
+  "lectura_alternativa_proporciones": [
+    0.330188679245283,
+    0.330188679245283,
+    0.19811320754716982,
+    0.14150943396226415
+  ]
+}

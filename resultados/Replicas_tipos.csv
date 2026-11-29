@@ -1,0 +1,81 @@
+replica,tipo,usuarios
+1,Rápido,1016
+1,Normal,734
+1,Lento,1141
+1,Muy lento,1144
+2,Rápido,1002
+2,Normal,821
+2,Lento,1094
+2,Muy lento,1089
+3,Rápido,1045
+3,Normal,769
+3,Lento,1069
+3,Muy lento,1113
+4,Rápido,1031
+4,Normal,802
+4,Lento,1064
+4,Muy lento,1129
+5,Rápido,1028
+5,Normal,776
+5,Lento,1100
+5,Muy lento,1092
+6,Rápido,1019
+6,Normal,772
+6,Lento,1111
+6,Muy lento,1135
+7,Rápido,1025
+7,Normal,821
+7,Lento,1103
+7,Muy lento,1103
+8,Rápido,1003
+8,Normal,795
+8,Lento,1091
+8,Muy lento,1147
+9,Rápido,992
+9,Normal,759
+9,Lento,1137
+9,Muy lento,1045
+10,Rápido,1030
+10,Normal,810
+10,Lento,1090
+10,Muy lento,1103
+11,Rápido,1023
+11,Normal,779
+11,Lento,1200
+11,Muy lento,1076
+12,Rápido,1017
+12,Normal,786
+12,Lento,1097
+12,Muy lento,1138
+13,Rápido,991
+13,Normal,758
+13,Lento,1117
+13,Muy lento,1101
+14,Rápido,955
+14,Normal,806
+14,Lento,1138
+14,Muy lento,1099
+15,Rápido,964
+15,Normal,843
+15,Lento,1069
+15,Muy lento,1122
+16,Rápido,1007
+16,Normal,802
+16,Lento,1112
+16,Muy lento,1086
+17,Rápido,972
+17,Normal,794
+17,Lento,1117
+17,Muy lento,1119
+18,Rápido,991
+18,Normal,796
+18,Lento,1098
+18,Muy lento,1141
+19,Rápido,1060
+19,Normal,876
+19,Lento,1079
+19,Muy lento,1093
+20,Rápido,989
+20,Normal,835
+20,Lento,1094
+20,Muy lento,1124
