@@ -35,9 +35,6 @@ python3 -m venv .venv
 - `simulacion.py`: modelo, pilotos, eliminación del transitorio, intervalos, escenarios y comprobaciones.
 - `requirements.txt`: dependencias necesarias para ejecutar.
 - `versiones_verificadas.txt`: versiones exactas del entorno con el que se generaron las evidencias.
-- `Hernandez_Yuliet_problemaParqueadero.doc` y `.docx`: informe con introducción, metodología, resultados y conclusiones.
-- `Guion_video.md`: guion con indicaciones de pantalla, duración orientativa de cinco a seis minutos; ajustar si el docente fija otro límite.
-- `Guia_entrega.md`: pasos para subir los archivos a GitHub y entregar la actividad.
 - `resultados/Resultados_Supercentro.xlsx`: tablas de cajeros, usuarios, escenarios, sensibilidad, verificación y réplicas.
 - `resultados/*.csv`: las mismas tablas como datos abiertos y trazas de una réplica.
 - `resultados/01_estado_estable.png` a `08_capacidad_y_colas.png`: ocho evidencias gráficas, incluidas proporciones, tiempos por tipo y capacidad ampliada.
@@ -84,13 +81,11 @@ El contraste t de una muestra usa las medias de réplicas; los valores p son exp
 
 ## Reproducibilidad
 
-Semillas: pilotos 11000+i, finales 22000+i y escenarios 33000+i. El control aislado usa 44000+i. Se usan semillas compartidas entre escenarios para comparación, pero réplicas independientes dentro de cada escenario. Los porcentajes provienen del laboratorio, pero este sigue sin definir una regla única de agregación de llegadas. Los valores del informe ya están generados; ejecutar el programa sobrescribe las evidencias, no el informe Word. Si se cambian parámetros, deben actualizarse también el informe y el guion. Variaciones de versiones de librerías pueden afectar redondeos.
+Semillas: pilotos 11000+i, finales 22000+i y escenarios 33000+i. El control aislado usa 44000+i. Se usan semillas compartidas entre escenarios para comparación, pero réplicas independientes dentro de cada escenario. Los porcentajes provienen del laboratorio, pero este sigue sin definir una regla única de agregación de llegadas. Ejecutar el programa regenera las tablas y gráficas de resultados. Si se cambian los parámetros, deben actualizarse también el análisis y las conclusiones. Las versiones de las librerías pueden producir pequeñas diferencias numéricas.
 
 ## Fuentes
 
 - Enunciado y rúbrica suministrados por IU Digital de Antioquia para esta actividad.
-- Laboratorio Final de Parqueaderos, Semana 7 Estimación de Parámetros, Distribuciones discretas y Statistical Estimation Blueprint, materiales suministrados en esta conversación.
+- Laboratorio Final de Parqueaderos, Semana 7 Estimación de Parámetros, Distribuciones discretas y Statistical Estimation Blueprint,materiales de apoyo del módulo 4.
 - NPTEL, M/G/1 Queue: https://archive.nptel.ac.in/content/storage2/courses/117103017/module5/lec1/2.html
 - IIT Delhi, M/G/1 Queue: https://web.iitd.ac.in/~dharmar/virtuallab/Theory/MG1inf.pdf
-
-La carpeta está preparada para GitHub. No se ha publicado un repositorio ni grabado el video.
